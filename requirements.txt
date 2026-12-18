@@ -1,0 +1,8 @@
+Django==6.1.4
+strawberry-graphql==0.347.0
+strawberry-graphql-django==0.99.4
+channels==4.3.2
+daphne==4.2.3
+
+# For several server processes in production, set REDIS_URL and install:
+# channels-redis
